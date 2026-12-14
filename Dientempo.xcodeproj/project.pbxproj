@@ -7,17 +7,17 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		50E6225B87A2BF6487C35FCF /* PremiumManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F118835290CC5DB8D6909392 /* PremiumManager.swift */; };
-		DECF83755BCE829E7B0DC5F2 /* PurchaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3833ED89BD2C689BD95E09B /* PurchaseManager.swift */; };
-		A894E880A627AF14C325B8A6 /* PremiumManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCF4EB8367E47871C73404F7 /* PremiumManagerTests.swift */; };
 		3B8B436340CAC7D6872D1790 /* SpanishNumberSpeaker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B488F5766E2D67FA7933E9C /* SpanishNumberSpeaker.swift */; };
 		3C892D9B62BD612BE9F90BF0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FC661758D9F811FBB30124D4 /* Assets.xcassets */; };
 		3FFF482D159D1279CA16FEF2 /* SpanishVoiceSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3933AFB64E5077C303656A22 /* SpanishVoiceSettings.swift */; };
+		50E6225B87A2BF6487C35FCF /* PremiumManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F118835290CC5DB8D6909392 /* PremiumManager.swift */; };
 		5C83265B8E3970FA6635A8C8 /* DientempoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86FE1BAD68399702E4278DD0 /* DientempoApp.swift */; };
 		8E4AF3071ED9139D3EDD001B /* SpanishNumberFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53EEF06D047CC31E7B81EDF8 /* SpanishNumberFormatter.swift */; };
+		A894E880A627AF14C325B8A6 /* PremiumManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCF4EB8367E47871C73404F7 /* PremiumManagerTests.swift */; };
 		BFD0BE7E1DB4D8C4D0CEACE2 /* ToothCountingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4015F3093B1E9C83D2AD7224 /* ToothCountingViewModel.swift */; };
 		C7691E79840E4796BCE4D964 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3273CCD5C636620F7110C5F5 /* Foundation.framework */; };
 		CA3D39FF43D0ECB6C4CC0812 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3273CCD5C636620F7110C5F5 /* Foundation.framework */; };
+		DECF83755BCE829E7B0DC5F2 /* PurchaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3833ED89BD2C689BD95E09B /* PurchaseManager.swift */; };
 		E52F1EE3C1D6F4D5C768F9A2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FA8681C06C455F4AD255279 /* ContentView.swift */; };
 		FAC48CAA1A82CAC4073EDFBE /* SpanishNumberFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDB982B9C76AF0CFD46706F3 /* SpanishNumberFormatterTests.swift */; };
 /* End PBXBuildFile section */
@@ -43,11 +43,11 @@
 		4C688140D62D4A1D475F3597 /* Dientempo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Dientempo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		53EEF06D047CC31E7B81EDF8 /* SpanishNumberFormatter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SpanishNumberFormatter.swift; sourceTree = "<group>"; };
 		86FE1BAD68399702E4278DD0 /* DientempoApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DientempoApp.swift; sourceTree = "<group>"; };
+		CCF4EB8367E47871C73404F7 /* PremiumManagerTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PremiumManagerTests.swift; sourceTree = "<group>"; };
+		D3833ED89BD2C689BD95E09B /* PurchaseManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PurchaseManager.swift; sourceTree = "<group>"; };
+		F118835290CC5DB8D6909392 /* PremiumManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PremiumManager.swift; sourceTree = "<group>"; };
 		FC661758D9F811FBB30124D4 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		FDB982B9C76AF0CFD46706F3 /* SpanishNumberFormatterTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SpanishNumberFormatterTests.swift; sourceTree = "<group>"; };
-		F118835290CC5DB8D6909392 /* PremiumManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PremiumManager.swift; sourceTree = "<group>"; };
-		D3833ED89BD2C689BD95E09B /* PurchaseManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PurchaseManager.swift; sourceTree = "<group>"; };
-		CCF4EB8367E47871C73404F7 /* PremiumManagerTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PremiumManagerTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -177,7 +177,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastSwiftUpdateCheck = 2650;
-				LastUpgradeCheck = 2650;
+				LastUpgradeCheck = 2710;
 				TargetAttributes = {
 					75D81A1F13F99BBC3D4E0CC3 = {
 						CreatedOnToolsVersion = 26.5;
@@ -397,7 +397,7 @@
 				CURRENT_PROJECT_VERSION = 2026.06.16;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.dbystruev.dientempo.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -425,7 +425,7 @@
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -453,7 +453,7 @@
 				CURRENT_PROJECT_VERSION = 2026.06.16;
 				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.dbystruev.dientempo.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -482,7 +482,7 @@
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
